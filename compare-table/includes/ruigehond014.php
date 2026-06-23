@@ -520,7 +520,7 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 		if ( $subject_id + $field_id > 0 ) {
 			echo '<div id="ruigehond014-compare-overlay" class="close"><div class="wrap ruigehond014 compare">';
 			echo '<p class="spacer top">&nbsp;</p>';
-			echo '<button class="close" data-handle="close">×</button>';
+			echo '<button class="close button-secondary" data-handle="close">×</button>';
 			echo '<h2>', esc_html( $title ), '</h2>';
 			$this->tables_page_section_compare( $type_id, $subject_id, $field_id );
 			echo '<p class="spacer bottom">&nbsp;</p></div></div>';
@@ -552,7 +552,7 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 		} else {
 			return;
 		}
-		echo '<section class="ruigehond014_rows" data-table_name="compare">';
+		echo '<section class="ruigehond014_rows wp-core-ui" data-table_name="compare">';
 		foreach ( $rows as $index => $row ) {
 			$parent_name = $row->parent_name;
 			$label       = $row->parent_title;
@@ -592,7 +592,7 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 			if ( null !== $id ) {
 				echo ' data-id="', (int) $id, '"';
 			}
-			echo ' class="delete ruigehond014 ajaxupdate" value="', esc_html( $__clear ), '"/></div>';
+			echo ' class="delete ruigehond014 ajaxupdate button-secondary" value="', esc_html( $__clear ), '"/></div>';
 			echo '</div>';
 		}
 		echo '</section>';
@@ -624,7 +624,7 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 		$__title  = __( 'Title', 'compare-table' );
 		$__descr  = __( 'Description', 'compare-table' );
 		$__choose = __( 'Choose subject text', 'compare-table' );
-		echo '<section class="rows-sortable ruigehond014_rows" data-table_name="', esc_html( $table_short_name ), '">';
+		echo '<section class="rows-sortable ruigehond014_rows wp-core-ui" data-table_name="', esc_html( $table_short_name ), '">';
 		switch ( $table_short_name ) {
 			case 'subject':
 				echo '<h2>', esc_html__( 'Subject', 'compare-table' ), '</h2>';
@@ -726,12 +726,12 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 		}
 		echo '<div class="ruigehond014-edit"><a href="';
 		echo esc_url( $this->add_query_to_url( $current_url, "{$table_short_name}_id", urlencode( (string) $id ) ) );
-		echo '">', esc_html( $__edit ), '</a></div>';
+		echo '" class="button-primary">', esc_html( $__edit ), '</a></div>';
 		echo '<div class="ruigehond014-delete"><input type="button" data-handle="delete_permanently" data-table_name="';
 		echo esc_html( $table_short_name );
 		echo '" data-id="';
 		echo (int) $id;
-		echo '" class="delete ruigehond014 ajaxupdate" value="', esc_html( $__delete ), '"/></div>';
+		echo '" class="delete ruigehond014 ajaxupdate button-secondary" value="', esc_html( $__delete ), '"/></div>';
 		echo '</div>';
 
 		return ob_get_clean();

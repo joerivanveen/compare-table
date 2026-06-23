@@ -5,7 +5,6 @@
 .ruigehond014-row {
     position: relative;
     padding: .1rem .31rem;
-    border-radius: 3px;
     border: solid 1px rgba(0, 0, 0, 0);
 }
 
@@ -33,6 +32,7 @@
 .ruigehond014-row > * {
     display: inline-block;
     vertical-align: middle;
+    margin-right: 2px;
 }
 
 .ruigehond014-row > label {
@@ -59,14 +59,12 @@
     cursor: pointer;
     text-decoration: none;
     box-sizing: border-box;
-    border-radius: 2px;
     outline: 0;
     font-size: .8rem;
     line-height: 1rem;
 }
 
 .ruigehond014-edit > * {
-    background-color: #2271b1; /* WordPress blue */
     vertical-align: middle;
 }
 
@@ -81,22 +79,12 @@
     overflow: hidden;
 }
 
-#ruigehond014-compare-overlay .close:hover,
-.ruigehond014-edit > *:hover {
-    color: rgb(255, 255, 255);
-    background-color: #1e8cbe; /* WordPress blue hover */
-}
-
 .ruigehond014-delete .delete {
     display: none;
 }
 
 .ruigehond014-delete .delete[data-id] {
     display: inline-block;
-}
-
-.ruigehond014-delete .delete:hover {
-    background-color: rgb(200, 0, 0);
 }
 
 /**
@@ -130,7 +118,7 @@
 
 #ruigehond014-compare-overlay .wrap .close {
     float: right;
-    margin: 10px;
+    margin-top: -10px;
     cursor: pointer;
 }
 
@@ -144,7 +132,6 @@
     left: 30vw;
     top: 200px;
     padding: 2vw;
-    border-radius: 2vw;
     border: ridge 3px #eee;
     background-color: #fff;
     z-index: 100000; /* 1 above wp admin bar */
@@ -170,8 +157,6 @@
 
 .ruigehond.notice {
     padding: 1em;
-    border-bottom-left-radius: 1em;
-    border-bottom-right-radius: 1em;
     color: rgb(0, 0, 0);
     background-color: rgb(240, 240, 240);
     font-weight: bold;
