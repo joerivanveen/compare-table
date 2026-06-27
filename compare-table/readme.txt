@@ -5,7 +5,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=hallo
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 2.0.2
+Stable tag: 2.0.3
 License: GPLv3
 
 Creates a table where a visitor can compare services or items or anything really, that you provide from the admin interface.
@@ -19,6 +19,11 @@ In your dashboard create as many tables as you want. Each table has *subjects* (
 You can order the subjects and fields in any way you want. You can also add a description to each field, which will be shown when a visitor hovers over the field name.
 
 Set the initial view of each table (how many columns, which subjects) which the visitor can change with select lists.
+The subjects appear in the order you have put them in the dashboard, but you can also pre-select different columns in the query string when you link to a table, like so:
+
+`https://wp-developer.eu/child-page/?compare-table-column-0=35%20mm&compare-table-column-1=50%20mm&compare-table-column-2=400%20mm`
+
+Column indexes are 0-based, so the query string parameter 'compare-table-column-0' must contain the subject for the first column. This currently only works with one table on the page.
 
 Everything is nicely formatted by default, albeit a bit bland. You can easily override the css with your own, should you want to.
 
@@ -49,6 +54,8 @@ Install the plugin by clicking ‘Install now’ below, or the ‘Download’ bu
 4. General settings.
 
 == Changelog ==
+
+2.0.3: update doc and honor admin theme colors
 
 2.0.2: fix keep number of columns constant
 
