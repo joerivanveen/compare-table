@@ -3,9 +3,9 @@
 Plugin Name: Compare table
 Plugin URI: https://github.com/joerivanveen/compare-table
 Description: Creates a table where a visitor can compare services or items or anything really, that you provide from the admin interface.
-Version: 2.0.3
+Version: 2.0.4
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
 Author: Joeri van Veen
 Author URI: https://wp-developer.eu
@@ -19,12 +19,12 @@ declare( strict_types=1 );
 defined( 'ABSPATH' ) || die();
 
 // This is plugin nr. 14 by Ruige hond. It identifies as: ruigehond014.
-const RUIGEHOND014_VERSION = '2.0.3';
+const RUIGEHOND014_VERSION = '2.0.4';
 
 $ruigehond014_basename = plugin_basename( __FILE__ );
 $ruigehond014_dirname  = dirname( __FILE__ );
 
-if ( ! class_exists( 'ruigehond_0_5_0\ruigehond', false ) ) {
+if ( ! class_exists( 'ruigehond_0_6_1\ruigehond', false ) ) {
 	include_once( "$ruigehond014_dirname/includes/ruigehond.php" ); // base class
 }
 include_once( "$ruigehond014_dirname/includes/ruigehond014.php" );

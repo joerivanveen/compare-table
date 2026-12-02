@@ -3,9 +3,9 @@ Contributors: ruigehond
 Tags: compare, table, services, items, interactive
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=hallo@ruigehond.nl&lc=US&item_name=Compare+table&no_note=0&cn=&currency_code=USD&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.3
+Stable tag: 2.0.4
 License: GPLv3
 
 Creates a table where a visitor can compare services or items or anything really, that you provide from the admin interface.
@@ -54,6 +54,8 @@ Install the plugin by clicking ‘Install now’ below, or the ‘Download’ bu
 4. General settings.
 
 == Changelog ==
+
+2.0.4: compatible with php 8.5 and wp 7.2
 
 2.0.3: update doc and honor admin theme colors
 

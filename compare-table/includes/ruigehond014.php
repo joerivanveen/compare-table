@@ -4,9 +4,9 @@ declare( strict_types=1 );
 
 namespace ruigehond014;
 
-use ruigehond_0_5_0;
+use ruigehond_0_6_1;
 
-class ruigehond014 extends ruigehond_0_5_0\ruigehond {
+class ruigehond014 extends ruigehond_0_6_1\ruigehond {
 	// variables that hold cached items
 	private string $database_version, $basename, $admin_url, $empty_cell_contents;
 	private $queue_frontend_css, $fetch_table_by_ajax, $select_below_titles, $remove_on_uninstall, $is_mobile = false;
@@ -17,7 +17,9 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 		parent::__construct( 'ruigehond014' );
 		$this->basename = $basename;
 		// table names
-		$wp_prefix           = $this->wpdb->prefix;
+		global $wpdb;
+		$wp_prefix           = $wpdb->prefix;
+		$this->wpdb          = $wpdb;
 		$this->table_prefix  = "{$wp_prefix}ruigehond014_";
 		$this->table_type    = "{$wp_prefix}ruigehond014_type";
 		$this->table_subject = "{$wp_prefix}ruigehond014_subject";
@@ -282,7 +284,7 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 		return ob_get_clean();
 	}
 
-	public function handle_input( array $args ): ruigehond_0_5_0\returnObject {
+	public function handle_input( array $args ): ruigehond_0_6_1\returnObject {
 		check_ajax_referer( 'ruigehond014_nonce', 'nonce' );
 		if ( false === current_user_can( 'edit_posts' ) || ! is_admin() ) {
 			return $this->getReturnObject( esc_html__( 'You do not have sufficient permissions to access this page.', 'compare-table' ) );
@@ -627,11 +629,11 @@ class ruigehond014 extends ruigehond_0_5_0\ruigehond {
 		echo '<section class="rows-sortable ruigehond014_rows wp-core-ui" data-table_name="', esc_html( $table_short_name ), '">';
 		switch ( $table_short_name ) {
 			case 'subject':
-				echo '<h2>', esc_html__( 'Subject', 'compare-table' ), '</h2>';
+				echo '<h2>', esc_html__( 'Subject', 'compare-table' ), ' (', esc_html__( 'X-axis', 'compare-table' ), ')</h2>';
 				echo '<div class="ruigehond014-row header-row"><span>', esc_html( $__title ), '</span><span>', esc_html( $__descr ), '</span></div>';
 				break;
 			case 'field':
-				echo '<h2>', esc_html__( 'Field', 'compare-table' ), '</h2>';
+				echo '<h2>', esc_html__( 'Field', 'compare-table' ), ' (', esc_html__( 'Y-axis', 'compare-table' ), ')</h2>';
 				echo '<div class="ruigehond014-row header-row"><span>', esc_html( $__title ), '</span><span>', esc_html( $__descr ), '</span></div>';
 				break;
 			case 'type':
